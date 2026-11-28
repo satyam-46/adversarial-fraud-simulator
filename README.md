@@ -3,6 +3,7 @@
 **Closed-loop financial fraud stress-testing & deterministic Python AST rule remediation powered by Gemini 4 (`Hydrogen`, `Neon`, `Carbon`, and `Nano Banana 2.1`).**
 
 - **Live Demo (Google Cloud Run)**: https://adversarial-fraud-simulator-212762526927.us-central1.run.app
+- **Public Repository**: https://github.com/satyam-46/adversarial-fraud-simulator
 - **Track**: Finance — Automated Risk Modeling & Fraud Detection (*Gemini 4 Sprints – Bangalore Edition*)
 - **License**: Apache 2.0
 
