@@ -74,7 +74,7 @@ On the live 3-round *Dormant Takeover + Forged Invoice Wire* benchmark:
 
 - **Deployed Live App (Google Cloud Run):** https://adversarial-fraud-simulator-212762526927.us-central1.run.app
 - **Public GitHub Repository:** https://github.com/satyam-46/adversarial-fraud-simulator
-- **Demo Video (Public / Unlisted YouTube):** *(Replace with your YouTube URL)*
+- **Demo Video (YouTube):** https://youtu.be/VW1R29m5zdQ
 
 ```bibtex
 @misc{gemini-4-sprints-bangalore-edition,
