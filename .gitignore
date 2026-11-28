@@ -6,5 +6,6 @@ __pycache__/
 node_modules/
 frontend/dist/
 *.tsbuildinfo
+*.mp4
 backend/fixtures/
 .DS_Store
