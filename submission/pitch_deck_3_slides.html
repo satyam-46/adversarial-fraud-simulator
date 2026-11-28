@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Adversarial Red-Team Fraud Simulator — 3-Slide Sprint Deck</title>
+  <style>
+    @page { size: 16in 9in; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #E5E7EB; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: #1F1F1F; }
+    .slide {
+      width: 1280px; height: 720px; margin: 24px auto; background: #FAF9F5;
+      padding: 56px 72px; display: flex; flex-direction: column; justify-content: space-between;
+      page-break-after: always; border: 1px solid #E2E0D8;
+    }
+    @media print { body { background: #FAF9F5; } .slide { margin: 0; border: none; width: 100vw; height: 100vh; } }
+    .topbar, .botbar { display: flex; justify-content: space-between; font-family: ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #5F6368; padding-bottom: 16px; border-bottom: 1px solid #DEDCD3; }
+    .botbar { border-bottom: none; border-top: 1px solid #DEDCD3; padding-bottom: 0; padding-top: 16px; }
+    h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 54px; line-height: 1.08; color: #141414; margin-bottom: 16px; }
+    h1 em { color: #1D4ED8; font-style: italic; }
+    .lead { font-size: 19px; line-height: 1.5; color: #3C4043; max-width: 980px; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 28px; }
+    .sec-label { font-family: ui-monospace, monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding-bottom: 8px; margin-bottom: 16px; border-bottom: 2px solid; }
+    .sec-red { color: #B91C1C; border-color: #B91C1C; }
+    .sec-green { color: #0F766E; border-color: #0F766E; }
+    .sec-blue { color: #1D4ED8; border-color: #1D4ED8; }
+    .item { margin-bottom: 18px; }
+    .item h3 { font-size: 17px; font-weight: 600; margin-bottom: 5px; color: #141414; }
+    .item p { font-size: 14.5px; line-height: 1.5; color: #4B5563; }
+    .rows { margin-top: 18px; border-top: 1px solid #DEDCD3; }
+    .row { display: grid; grid-template-columns: 56px 240px 1fr; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #DEDCD3; }
+    .num { font-family: ui-monospace, monospace; font-size: 12px; color: #6B7280; }
+    .rtitle { font-weight: 600; font-size: 16px; color: #141414; }
+    .rdesc { font-size: 14px; line-height: 1.45; color: #3C4043; }
+    code { font-family: ui-monospace, monospace; background: #EFECE4; padding: 2px 6px; border-radius: 4px; font-size: 12.5px; color: #1D4ED8; }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1 -->
+  <section class="slide">
+    <div class="topbar"><span>GEMINI 4 SPRINTS — FINANCE (BANGALORE EDITION)</span><span>01 / 03</span></div>
+    <div>
+      <h1>Adversarial Red-Team<br/><em>Fraud Simulator</em></h1>
+      <p class="lead">A closed-loop Gemini 4 multi-agent arena where parallel Hydrogen subagents invent evasive fraud &amp; benign twin traffic, and stateful Neon &amp; Carbon defenders patch deterministic AST rules in real time.</p>
+      <div class="cols">
+        <div>
+          <div class="sec-label sec-red">Why Current Defenses Lag</div>
+          <div class="item">
+            <h3>Static rules miss multi-hop &amp; multimodal mutations</h3>
+            <p>Fixed dollar thresholds and single-hop velocity caps fail when attackers split transfers below $10k, route 3-node shell cycles (A→B→C→A), or pair dormant treasury wires with doctored vendor invoices.</p>
+          </div>
+          <div class="item">
+            <h3>Reactive whack-a-mole freezes good customers</h3>
+            <p>Payment Risk Engineers usually patch blind spots after losses land—frequently breaking prior rules or freezing verified SMB payroll batches.</p>
+          </div>
+        </div>
+        <div>
+          <div class="sec-label sec-green">How Gemini 4 Adversarial Simulation Solves It</div>
+          <div class="item">
+            <h3>Pre-flight rules against adaptive AI red-teams</h3>
+            <p>Each round pits parallel <code>gemini-4-hydrogen</code> attackers &amp; multimodal invoice checks against stateful <code>gemini-4-neon</code> and escalated <code>gemini-4-carbon</code> defenders.</p>
+          </div>
+          <div class="item">
+            <h3>Zero-eval() deterministic scoring + Human Canary Gate</h3>
+            <p>Pure Python AST + <code>networkx</code> computes true Precision, Recall &amp; Cumulative Vault F1; human Risk Engineers review dollar blast radius before approving to Canary.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="botbar"><span>Target Persona • Payment Risk Engineers &amp; Fraud Strategy Leads</span><span>Gemini 4 Interactions API • Google Cloud Run</span></div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <div class="topbar"><span>HOW IT WORKS — GEMINI 4 MULTI-MODEL ARCHITECTURE</span><span>02 / 03</span></div>
+    <div>
+      <h1>Five-stage loop with <em>deterministic verification</em></h1>
+      <p class="lead">Four Gemini models collaborate over the Interactions API (v1) with live streamed thought summaries; Python AST &amp; graph algorithms compute exact metrics with zero arbitrary <code>eval()</code>.</p>
+      <div class="rows">
+        <div class="row">
+          <span class="num">01</span>
+          <span class="rtitle">Hydrogen Parallel Swarm</span>
+          <span class="rdesc">Concurrent <code>gemini-4-hydrogen</code> subagents emit Pydantic-validated evasive fraud rows + hard-negative benign payroll/escrow traffic; multimodal Hydrogen + <code>Nano Banana 2.1</code> audit wire invoices.</span>
+        </div>
+        <div class="row">
+          <span class="num">02</span>
+          <span class="rtitle">AST &amp; Graph Sandbox</span>
+          <span class="rdesc">Computes 16 deterministic features (<code>in_2hop_cycle</code>, <code>near_threshold_count_24h</code>, <code>shared_device_sender_count</code>, <code>invoice_mismatch_flag</code>) and evaluates allowlisted AST nodes across a Cumulative Regression Vault.</span>
+        </div>
+        <div class="row">
+          <span class="num">03</span>
+          <span class="rtitle">Neon → Carbon Defender</span>
+          <span class="rdesc">Stateful <code>gemini-4-neon</code> (chained via <code>previous_interaction_id</code>) authors rule patches + <code>false_positive_guard</code>; automatically escalates in-session to <code>gemini-4-carbon</code> on Vault F1 dips.</span>
+        </div>
+        <div class="row">
+          <span class="num">04</span>
+          <span class="rtitle">Material 3 Glass-Box + Canary</span>
+          <span class="rdesc">FastAPI streams live <code>thinking_summaries="auto"</code> over SSE to a minimal Material 3 UI with Human-in-the-Loop Canary sign-off &amp; natural-language constraint re-patching.</span>
+        </div>
+      </div>
+    </div>
+    <div class="botbar"><span>No Hallucinated Scores • Zero eval() Safe AST Traversal</span><span>Hydrogen • Neon • Carbon • Nano Banana 2.1</span></div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div class="topbar"><span>EMPIRICAL RESULTS &amp; LIVE CLOUD RUN DEMO</span><span>03 / 03</span></div>
+    <div>
+      <h1>Verified live in <em>one click</em></h1>
+      <p class="lead">Judges open the public Cloud Run URL and launch any preset—or inject a custom evasion prompt / invoice scan—with zero setup.</p>
+      <div class="cols">
+        <div>
+          <div class="sec-label sec-blue">Live Benchmark Results (3-Round Vault)</div>
+          <div class="item">
+            <h3>0.000 → 1.000 Cumulative Vault F1</h3>
+            <p>Legacy static wire cap missed 100% of sub-$25k dormant takeovers ($0 blocked). Across 3 rounds, Neon + Carbon hardened 5 orthogonal AST rules to <strong>1.00 Precision, 1.00 Recall, 1.000 F1</strong>.</p>
+          </div>
+          <div class="item">
+            <h3>$261,050 Fraud Blocked · 0 Payroll Frozen</h3>
+            <p>Multimodal Hydrogen flagged 100% of doctored $19,850 invoices while sparing genuine $20,400 facility leases and corporate payroll runs.</p>
+          </div>
+        </div>
+        <div>
+          <div class="sec-label sec-green">Interactive Judge Capabilities</div>
+          <div class="item">
+            <h3>3 One-Click Presets + Custom Injection</h3>
+            <p>Sub-Threshold Smurfing vs. Payroll, 2-Hop/3-Hop Shell Mule Rings, and Dormant Takeover + Forged Invoice Wires—plus live custom tactic prompts.</p>
+          </div>
+          <div class="item">
+            <h3>Human Canary Gate &amp; Live Invoice Lab</h3>
+            <p>Inspect dollar blast radius, apply live Risk Officer constraints via stateful Neon, or synthesize/upload test invoices with Nano Banana 2.1.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="botbar"><span>Live URL: adversarial-fraud-simulator-212762526927.us-central1.run.app</span><span>Apache 2.0 • FastAPI + React + Google Cloud Run</span></div>
+  </section>
+
+</body>
+</html>
